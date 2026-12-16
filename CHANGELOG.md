@@ -6,6 +6,19 @@ All notable changes to `phil/commerce-stripe-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.1-alpha - 2026-12-16
+
+### Changed
+
+- The development requirements take `phil/commerce-pos-bundle` 0.3, the minor version published on 2026-12-15, and no
+  earlier one.
+
+### Security
+
+- Requires `phil/commerce-bundle` 0.5.8-alpha, its latest security release; earlier versions are no longer accepted.
+- Requires `phil/ddd-bundle` 0.4.1-alpha, its latest security release; earlier versions are no longer accepted.
+- Requires `phil/safe-http` 0.5.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.3.0-alpha - 2026-12-15
 
 It needs phil/commerce-bundle 0.5.7, for `OffSessionGateway` and

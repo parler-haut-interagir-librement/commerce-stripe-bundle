@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=fc9d8b94081a3ee91541a89773e07ba71dbae51e4dd222c5fd6d305445a7f491 -->
+<!-- phil-dev source-sha256=926b1a684b90937bff5955f68b8b34d963a76089d8285e04fdf657d38efb21c5 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/commerce-stripe-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-16
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/commerce-pos-bundle` 0.3, la version mineure publiée le 2026-12-15, et
+  aucune plus ancienne.
+
+### Sécurité
+
+- Exige `phil/commerce-bundle` 0.5.8-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/ddd-bundle` 0.4.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/safe-http` 0.5.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.3.0-alpha - 2026-12-15
 
