@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=4be4bf1f64772f1a98d8a1321207854f21e601257557a9435bbf0771d2b08153 -->
+<!-- phil-dev source-sha256=51c02ffbbc66e7781362d983941d67eebcc0e8e3cdaf2f98d7bc41d6969f2257 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/commerce-stripe-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.1-alpha - 2026-12-26
+
+### Modifié
+
+- La documentation ne dit plus qu'un prélèvement sans l'acheteur se redemande sans risque après `StripeUnreachable` : un
+  second appel de `Payments::chargeOffSession()` crée un autre paiement, sous une autre clé d'idempotence, et la carte
+  peut être débitée deux fois. Elle dit quoi chercher d'abord dans Stripe. Un remboursement ou une capture garde sa clé.
+- Les dépendances de développement prennent `phil/commerce-pos-bundle` 0.5, la version mineure qu'ouvre sa branche
+  principale, et aucune plus ancienne.
+- Accepte `phil/commerce-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.6.
+- Accepte `phil/safe-http` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.1.
 
 ## 0.4.0-alpha - 2026-12-18
 
