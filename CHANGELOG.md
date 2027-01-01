@@ -6,6 +6,14 @@ All notable changes to `phil/commerce-stripe-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.3-alpha - 2027-01-01
+
+### Changed
+
+- Accepts `phil/ddd-bundle` 0.7, the minor version its main branch opens, as well as 0.5 and 0.6.
+- Accepts `phil/commerce-bundle` 0.9, the minor version its main branch opens, as well as 0.8.
+- Accepts `phil/commerce-pos-bundle` 0.7, the minor version its main branch opens, as well as 0.6.
+
 ## 0.4.2-alpha - 2026-12-29
 
 ### Security

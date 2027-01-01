@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=0d86d4e39a1795a746fbbafb6e7753ff899791eb5cb545eb5a232c93607067bd -->
+<!-- phil-dev source-sha256=ed480f027d7f69984495da3f3a11488182d2486df03c66a24b20a90e4014ebd7 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/commerce-stripe-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.3-alpha - 2027-01-01
+
+### Modifié
+
+- Accepte `phil/ddd-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.5 et 0.6.
+- Accepte `phil/commerce-bundle` 0.9, la version mineure qu'ouvre sa branche principale, ainsi que 0.8.
+- Accepte `phil/commerce-pos-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.6.
 
 ## 0.4.2-alpha - 2026-12-29
 
